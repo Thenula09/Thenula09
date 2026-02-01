@@ -27,9 +27,6 @@ I am a passionate technology enthusiast currently exploring the world of program
 
 ---
 
-### 📫 How to reach me:
-- **Email:** [Oyaage Email eka methana danna]
-- **LinkedIn:** [Oyaage LinkedIn link eka methana danna]
 
 ---
 
